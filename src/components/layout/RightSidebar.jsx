@@ -57,7 +57,7 @@ export function RightSidebar() {
                             <Bot className="h-3.5 w-3.5 text-primary" />
                          </div>
                          <div className="bg-muted/30 p-3 rounded-lg text-xs leading-relaxed">
-                            I see you're working on the dashboard layout. Would you like me to generate a summary of the current component structure?
+                            I see you&apos;re working on the dashboard layout. Would you like me to generate a summary of the current component structure?
                          </div>
                       </div>
                    </div>

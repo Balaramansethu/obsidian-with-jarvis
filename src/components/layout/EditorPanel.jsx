@@ -35,7 +35,7 @@ export function EditorPanel() {
                  <ul className="list-disc pl-5 space-y-1">
                     <li><strong>Resizable Panes</strong>: Using <code>react-resizable-panels</code> for flexible layout management.</li>
                     <li><strong>Collapsible Sidebars</strong>: Both left (file explorer) and right (properties) panels can be toggled.</li>
-                    <li><strong>Dark Mode Optimization</strong>: Ensuring contrast ratios meet accessibility standards while maintaining the "obsidian" aesthetic.</li>
+                    <li><strong>Dark Mode Optimization</strong>: Ensuring contrast ratios meet accessibility standards while maintaining the &quot;obsidian&quot; aesthetic.</li>
                  </ul>
 
                  <h2 className="text-2xl font-semibold mt-8 mb-4">Architecture Overview</h2>
